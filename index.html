@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Detector de Notas — Clique aqui para capturar o som</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <button id="captureBtn" class="capture-btn" aria-pressed="false">
+        <span class="microphone" aria-hidden="true">🎤</span>
+        <span class="label">Clique aqui para capturar o som</span>
+      </button>
+
+      <div id="info" class="info">
+        <div>Frequência: <strong id="freq">—</strong> Hz</div>
+        <div>Nota: <strong id="note">—</strong></div>
+        <div id="status" class="status">Status: aguardando</div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
